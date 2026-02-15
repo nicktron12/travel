@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header { padding: 1rem; background: #f8f8f8; }
+        .container { width: 906px; max-width: 100%; margin: 0 auto; text-align: center; }
+        .nav { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; justify-content: center; align-items: center; }
+        .nav a { text-decoration: none; color: #333; font-weight: 600; }
+        .nav a:hover { color: #0078d4; }
+
+        /* Blocks styling */
+        .block { padding: 1.25rem; margin: 1rem 0; border: 4px solid #ccc; border-radius: 8px; text-align: center; box-sizing: border-box; }
+        .block h2 { margin: 0 0 0.5rem 0; font-size: 1.25rem; }
+
+        /* Sub-blocks: split each section into two blocks */
+        .subblocks { display: flex; gap: 1rem; justify-content: center; align-items: stretch; flex-wrap: wrap; margin-top: 1rem; }
+        .subblock { flex: 1 1 280px; min-width: 220px; padding: 1rem; border: 3px dashed rgba(0,0,0,0.12); border-radius: 6px; background: #fff; box-sizing: border-box; text-align: left; }
+        /* Subblock borders use neutral color (no section colors) */
+        .subblock { border-color: rgba(0,0,0,0.12); }
+        .block h2 { margin: 0 0 0.5rem 0; font-size: 1.25rem; }
+        .muted-title { font-size: 0.9rem; color: rgba(0,0,0,0.45); text-transform: uppercase; font-weight: 600; margin-bottom: 0.5rem; }
+        .subblock h3 { margin: 0 0 0.5rem 0; }
+        .load-more-wrap { text-align: center; margin: 2rem 0 3rem; }
+        .load-more { display: inline-block; padding: 0.6rem 1.2rem; font-size: 0.95rem; color: rgba(0,0,0,0.45); text-transform: uppercase; font-weight: 600; background: transparent; border: 2px solid #777; border-radius: 6px; cursor: pointer; }
+        .load-more:hover { background: rgba(0,0,0,0.03); }
+        .subimage { width: 420px; max-width: 100%; height: auto; display: block; margin: 0 auto 0.5rem; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav aria-label="Main navigation">
+                <ul class="nav">
+                    <li><a href="#livestyle">LIFESTYLE</a></li>
+                    <li><a href="#photoduary">PHOTODIARY</a></li>
+                    <li><a href="#music">MUSIC</a></li>
+                    <li><a href="#travel">TRAVEL</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="livestyle" class="block">
+                <div class="subblocks">
+                    <div class="subblock">
+                        <img class="subimage" src="1 1.png" alt="placeholder">
+                        <div class="muted-title">LIFESTYLE</div>
+                        <h3>More than just a music festival</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                    <div class="subblock">
+                        <img class="subimage" src="2 1.png" alt="placeholder">
+                        <div class="muted-title">LIFESTYLE</div>
+                        <h3>Life tastes better with coffee</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="photoduary" class="block">
+                <div class="subblocks">
+                    <div class="subblock">
+                        <img class="subimage" src="3 1.png" alt="placeholder">
+                        <div class="muted-title">PHOTODIARY</div>
+                        <h3>American dream</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                    <div class="subblock">
+                        <img class="subimage" src="4 1.png" alt="placeholder">
+                        <div class="muted-title">PHOTODIARY</div>
+                        <h3>A day exploring the Alps</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="music" class="block">
+                <div class="subblocks">
+                    <div class="subblock">
+                        <img class="subimage" src="1 2.png" alt="placeholder">
+                        <div class="muted-title">MUSIC</div>
+                        <h3>Top 10 song for running</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                    <div class="subblock">
+                        <img class="subimage" src="2 2.png" alt="placeholder">
+                        <div class="muted-title">MUSIC</div>
+                        <h3>Cold winter days</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <div class="load-more-wrap">
+            <button class="load-more">Load more</button>
+        </div>
+    </div>
+</body>
+</html>
